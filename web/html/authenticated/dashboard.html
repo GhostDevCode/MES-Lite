@@ -1,0 +1,25 @@
+{% extends "authenticated/base.html" %}
+
+{% block title %}Overview{% endblock %}
+
+{% block content %}
+
+<h2 class="text-lg font-bold mb-6">Overview</h2>
+<title>MES Lite - Dashboard</title>
+<div class="grid grid-cols-3 gap-4">
+
+    <div class="bg-zinc-900 p-4 rounded">
+        Active Jobs
+    </div>
+
+    <div class="bg-zinc-900 p-4 rounded">
+        Maintenance Due
+    </div>
+
+    <div class="bg-zinc-900 p-4 rounded">
+        ONLINE
+    </div>
+
+</div>
+
+{% endblock %}

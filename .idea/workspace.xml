@@ -1,7 +1,33 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
   <component name="ChangeListManager">
-    <list default="true" id="e95f46a3-894b-4d80-864c-4415d3386e84" name="Changes" comment="" />
+    <list default="true" id="e95f46a3-894b-4d80-864c-4415d3386e84" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/authentification/AuthenticateUser.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/authentification/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/config/config.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/database/DatabaseConnector.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/database/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/web/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/web/assets/background.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/web/assets/styles/login.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/web/html/authenticated/base.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/web/html/authenticated/dashboard.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/web/html/authenticated/sub-dashboard/inventory.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/web/html/authenticated/sub-dashboard/logs.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/web/html/authenticated/sub-dashboard/maschines/maintenance.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/web/html/authenticated/sub-dashboard/maschines/printers.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/web/html/authenticated/sub-dashboard/maschines/status.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/web/html/authenticated/sub-dashboard/system/audit.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/web/html/authenticated/sub-dashboard/system/settings.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/web/html/authenticated/sub-dashboard/work-orders/jobs.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/web/html/authenticated/sub-dashboard/work-orders/kanban-cards.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/web/html/authenticated/sub-dashboard/work-orders/orders.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/web/html/index.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/web/html/login.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/web/main.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/main.py" beforeDir="false" afterPath="$PROJECT_DIR$/main.py" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -10,34 +36,57 @@
   <component name="FileTemplateManagerImpl">
     <option name="RECENT_TEMPLATES">
       <list>
+        <option value="CSS File" />
         <option value="Python Script" />
+        <option value="HTML File" />
       </list>
     </option>
   </component>
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
-  <component name="ProjectColorInfo"><![CDATA[{
-  "associatedIndex": 3,
-  "fromUser": false
-}]]></component>
+  <component name="HighlightingSettingsPerFile">
+    <setting file="file://$PROJECT_DIR$/web/html/login.html" root0="SKIP_HIGHLIGHTING" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 3,
+  &quot;fromUser&quot;: false
+}</component>
   <component name="ProjectId" id="3EVSk1HR3pvFPik5n64ESwrYXM6" />
+  <component name="ProjectLevelVcsManager">
+    <ConfirmationsSetting value="2" id="Add" />
+  </component>
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "Python.main.executor": "Run",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
-    "codeWithMe.voiceChat.enabledByDefault": "false",
-    "git-widget-placeholder": "main",
-    "last_opened_file_path": "/home/ghost/Dev/MES/MES-Lite/main.py"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ASKED_SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
+    &quot;DefaultHtmlFileTemplate&quot;: &quot;HTML File&quot;,
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;Python.main.executor&quot;: &quot;Run&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;last_opened_file_path&quot;: &quot;/home/ghost/Dev/MES/MES-Lite/main.py&quot;,
+    &quot;list.type.of.created.stylesheet&quot;: &quot;CSS&quot;,
+    &quot;run.code.analysis.last.selected.profile&quot;: &quot;aDefault&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;preferences.pluginManager&quot;
   }
-}]]></component>
+}</component>
+  <component name="RecentsManager">
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/web/html/authenticated/sub-dashboard/system" />
+      <recent name="$PROJECT_DIR$/web/html/authenticated/sub-dashboard/maschines" />
+      <recent name="$PROJECT_DIR$" />
+      <recent name="$PROJECT_DIR$/database/config" />
+      <recent name="$PROJECT_DIR$/database" />
+    </key>
+  </component>
   <component name="RunManager">
     <configuration name="main" type="PythonConfigurationType" factoryName="Python" nameIsGenerated="true">
       <module name="MES-Lite" />

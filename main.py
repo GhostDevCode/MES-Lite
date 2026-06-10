@@ -1,11 +1,17 @@
 import time
+from web.main import flask_run
+import database.DatabaseConnector as DatabaseConnector
 
 def main():
-    time.sleep(1)
+
+    database = DatabaseConnector.databaseConnect()
+
+    flask_run()
+
+
 
 
 if __name__ == '__main__':
-    #Time Messurement
     start = time.strftime("%D %T", time.localtime(time.time()))
     print("Start time: ", start)
     print("Starting MES-Lite")

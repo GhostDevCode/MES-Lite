@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
+
+    <style>
+        [x-cloak] { display: none !important; }
+    </style>
+
+</head>
+
+<body class="bg-zinc-950 text-zinc-100 flex min-h-screen">
+
+<div x-data="{ open: true, section: null }" class="flex w-full">
+
+<!-- SIDEBAR -->
+<aside
+    class="bg-zinc-900 border-r border-zinc-800 p-4 overflow-hidden"
+    :class="open ? 'w-64' : 'w-16'"
+    style="transition: width 0.25s ease-in-out;"
+>
+
+    <!-- HEADER -->
+    <div class="flex items-center justify-between mb-6">
+
+        <h1 x-show="open" class="text-xl font-bold whitespace-nowrap"
+            x-transition.opacity.duration.200ms>
+            MES Control
+        </h1>
+
+        <button @click="open = !open"
+                class="text-zinc-400 hover:text-white transition">
+            ☰
+        </button>
+
+    </div>
+
+    <nav class="space-y-1 text-sm">
+
+        <!-- OVERVIEW -->
+        <a class="flex items-center gap-2 p-2 rounded hover:bg-zinc-800 transition" href="/dashboard">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2"
+                 viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round"
+                      d="M3 13h8V3H3v10zm10 8h8V11h-8v10zM3 21h8v-6H3v6zm10-8h8V3h-8v10z"/>
+            </svg>
+            <span x-show="open">Overview</span>
+        </a>
+
+        <!-- WORK ORDERS -->
+        <button @click="section = section === 'wo' ? null : 'wo'"
+                class="w-full flex items-center justify-between p-2 rounded hover:bg-zinc-800 transition">
+
+            <span class="flex items-center gap-2">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2"
+                     viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round"
+                          d="M9 12h6m-6 4h6M7 4h10l2 2v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6l2-2z"/>
+                </svg>
+                <span x-show="open">Work Orders</span>
+            </span>
+
+            <span x-show="open"
+                  class="transition-transform duration-200"
+                  :class="section === 'wo' ? 'rotate-180' : ''">
+                ▾
+            </span>
+        </button>
+
+        <div x-show="section === 'wo' && open"
+             x-transition
+             class="pl-7 space-y-1 text-zinc-300">
+
+            <a href="#" class="block p-1 hover:text-white transition">Orders</a>
+            <a href="#" class="block p-1 hover:text-white transition">Jobs</a>
+            <a href="#" class="block p-1 hover:text-white transition">Kanban Cards</a>
+
+        </div>
+
+        <!-- MACHINES -->
+        <button @click="section = section === 'machines' ? null : 'machines'"
+                class="w-full flex items-center justify-between p-2 rounded hover:bg-zinc-800 transition">
+
+            <span class="flex items-center gap-2">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2"
+                     viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round"
+                          d="M6 9V3h12v6M6 18v3h12v-3M6 9h12v9H6V9z"/>
+                </svg>
+                <span x-show="open">Machines</span>
+            </span>
+
+            <span x-show="open"
+                  class="transition-transform duration-200"
+                  :class="section === 'machines' ? 'rotate-180' : ''">
+                ▾
+            </span>
+        </button>
+
+        <div x-show="section === 'machines' && open"
+             x-transition
+             class="pl-7 space-y-1 text-zinc-300">
+
+            <a href="#" class="block p-1 hover:text-white transition">Printers</a>
+            <a href="#" class="block p-1 hover:text-white transition">Status</a>
+            <a href="#" class="block p-1 hover:text-white transition">Maintenance</a>
+        </div>
+
+        <!-- Inventory -->
+        <button @click="section = section === 'inventory' ? null : 'inventory'"
+                class="w-full flex items-center justify-between p-2 rounded hover:bg-zinc-800 transition">
+
+            <span class="flex items-center gap-2">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2"
+                     viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round"
+                          d="M6 9V3h12v6M6 18v3h12v-3M6 9h12v9H6V9z"/>
+                </svg>
+                <span x-show="open">Inventory</span>
+            </span>
+
+            <span x-show="open"
+                  class="transition-transform duration-200"
+                  :class="section === 'inventory' ? 'rotate-180' : ''">
+                ▾
+            </span>
+        </button>
+
+        <div x-show="section === 'inventory' && open"
+             x-transition
+             class="pl-7 space-y-1 text-zinc-300">
+
+            <a href="#" class="block p-1 hover:text-white transition">Filament</a>
+            <a href="#" class="block p-1 hover:text-white transition">Consumables</a>
+            <a href="#" class="block p-1 hover:text-white transition">Spare-Parts</a>
+            <a href="#" class="block p-1 hover:text-white transition">Packaging Materials</a>
+        </div>
+
+        <!-- MAINTENANCE -->
+        <a class="flex items-center gap-2 p-2 rounded hover:bg-zinc-800 transition" href="#">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2"
+                 viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round"
+                      d="M11 4h2l1 2h3l1 2-2 2 1 2-2 2-2-2-2 2-2-2 1-2-2-2 1-2h3l1-2z"/>
+            </svg>
+            <span x-show="open">Maintenance</span>
+        </a>
+
+        <!-- LOGS -->
+        <a class="flex items-center gap-2 p-2 rounded hover:bg-zinc-800 transition" href="#">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2"
+                 viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round"
+                      d="M8 7h8M8 11h8M8 15h6M5 3h14v18H5V3z"/>
+            </svg>
+            <span x-show="open">Logs</span>
+        </a>
+
+        <!-- System -->
+        <button @click="section = section === 'system' ? null : 'system'"
+                class="w-full flex items-center justify-between p-2 rounded hover:bg-zinc-800 transition">
+
+            <span class="flex items-center gap-2">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2"
+                     viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round"
+                          d="M6 9V3h12v6M6 18v3h12v-3M6 9h12v9H6V9z"/>
+                </svg>
+                <span x-show="open">System</span>
+            </span>
+
+            <span x-show="open"
+                  class="transition-transform duration-200"
+                  :class="section === 'settings' ? 'rotate-180' : ''">
+                ▾
+            </span>
+        </button>
+
+        <div x-show="section === 'system' && open"
+             x-transition
+             class="pl-7 space-y-1 text-zinc-300">
+
+            <a href="/settings" class="block p-1 hover:text-white transition">Settings</a>
+            <a href="/audit" class="block p-1 hover:text-white transition">Audit</a>
+            <a href="#" class="block p-1 hover:text-white transition">Spare-Parts</a>
+            <a href="#" class="block p-1 hover:text-white transition">Packaging Materials</a>
+        </div>
+
+    </nav>
+
+    <div class="mt-6 text-xs text-zinc-500" x-show="open">
+        System v0.1 — Local MES
+    </div>
+
+</aside>
+
+<!-- MAIN -->
+        <!-- Dynamic Content -->
+    <main class="flex-1 p-6">
+        {% block content %}
+        {% endblock %}
+    </main>
+</div>
+
+</body>
+</html>

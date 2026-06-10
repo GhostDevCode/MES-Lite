@@ -1,0 +1,5 @@
+{
+  "databaseAddress": "mongodb://localhost:27017/",
+  "databaseName": "MES-Lite_Dev"
+
+}

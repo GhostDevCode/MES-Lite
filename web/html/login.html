@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <meta charset="UTF-8">
+<link href="/assets/styles/login.css" rel="stylesheet" type="text/css">
+<title>Authentication</title>
+</head>
+<body>
+<div class="background">
+<img alt="" src="/assets/background.jpg">
+    <div class="login-container">
+    <div class="login-box">
+        <h2>Welcome back,</h2>
+        <form method="post" action="/auth">
+            <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+            <input type="text" name="username" placeholder="Username" required>
+            <input type="password" name="password" placeholder="Password" required>
+            <button type="submit">Enter</button>
+        </form>
+    </div>
+</div>
+</div>
+</body>
+</html>
